@@ -1,0 +1,158 @@
+*{
+    margin: 0px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header .class_head{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    padding: 5px;
+    width: 95%;
+    z-index: 1000px;
+}
+header .class_head .nav{
+align-items: center;
+
+}
+header .class_head .nav ul{
+display: flex;
+gap: 15px;
+}
+header .class_head .nav ul li{
+    list-style: none;
+}
+header .class_head div h4{
+    color: rgb(3, 109, 74);
+    font-size: 20px;
+}
+.main .section_main{
+    display: flex;
+    margin-top: 20px;
+}
+.main .section_main .h1{
+    font-size: 60px;
+}
+.divimg img {
+    border-radius: 180px 80px 180px 80px;
+    border: 12px solid rgb(15, 193, 68);
+    margin-top: 10px;
+}
+.divimg img:hover{
+    transition: ease-in-out;
+    transform: rotate(6deg);
+}
+.section_main .btn button{
+    color: white;
+    background-color: rgb(3, 109, 74);
+    border-radius: 10px;
+    border: 2px solid black;
+    height: 60px;
+    width: auto;
+}
+.section_main .btn .btn1{
+    color: white;
+    background-color: blue;
+    border: 2px solid black;
+    height: 60px;
+    width: auto; 
+}
+
+.section_main .btn .btn1:hover{
+    transform: rotate(10deg);
+}
+.section_main .btn .str:hover{
+    transform: rotate(10deg);
+}
+.footer{
+    background-color: whitesmoke;
+}
+.sec{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 70px;
+    padding-left: 70px;
+    margin: 0%;
+}
+.titre h4{
+    font-size: 20px;
+    color: rgb(3, 109, 74);
+}
+.con ul{
+    list-style: none;
+    display: flex;
+}
+.nav ul li a{
+    text-decoration: none;
+}
+.con ul li a{
+    text-decoration: none;
+}
+.sectco{
+    background-color: whitesmoke;
+}
+.sectco h1{
+    text-align: center;
+}
+.compsect{
+    display: flex;
+    height: 300px;
+}
+.compsect div{
+    background-color: white;
+    margin: 12px;
+    border-radius: 15px;
+}
+.compsect div img{
+    border-radius: 100px;
+    border: 2px solid blue;
+    margin-left: 90px;
+}
+.compsect div h2{
+    text-align: center;
+}
+.sectreal{
+    background-color: whitesmoke;
+}
+.sectreal h2{
+    text-align: center;
+}
+.sectreal .divreal{
+    height: 300px;   
+}
+.divreal{
+    display: flex;
+    text-align: center;
+}
+.divreal div{
+    background-color: white;
+    margin: 12px;
+    border-radius: 15px;
+}
+.divreal div img{
+    border-radius: 100px;
+    border: 2px solid blue;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    margin: 70px;
+}
+.container .divform{
+   background-image: url(./mum.jpeg);
+   filter: blur(1px);
+   border-radius: 16px;
+}
+.container .divform form div input{
+    width: 400px;
+    border-radius: 12px;
+    height: 10px;
+}
+.container .divform form button{
+    margin-left: 180px;
+    border-radius: 16px;
+    background-color: green;
+    color: white;
+}
